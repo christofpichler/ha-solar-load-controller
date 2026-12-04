@@ -55,7 +55,7 @@ limit as freely usable AC surplus.
 Relevant helper:
 
 - `usable_battery_charge_for_ac_surplus(...)` in
-  [energy.py](/Users/A200029998/Documents/pool-automation/custom_components/solar_load_controller/energy.py)
+  [energy.py](../custom_components/solar_load_controller/energy.py)
 
 ### `projected_grid_import_w`
 
@@ -78,7 +78,7 @@ target, including charging losses.
 Relevant helper:
 
 - `required_input_energy(...)` in
-  [energy.py](/Users/A200029998/Documents/pool-automation/custom_components/solar_load_controller/energy.py)
+  [energy.py](../custom_components/solar_load_controller/energy.py)
 
 ## Day Class Capture
 
@@ -264,19 +264,19 @@ today.
 
 ### Key helpers
 
-In [energy.py](/Users/A200029998/Documents/pool-automation/custom_components/solar_load_controller/energy.py):
+In [energy.py](../custom_components/solar_load_controller/energy.py):
 
 - `household_energy_reserve_kwh(...)`
 - `time_priority_buffer_kwh(...)`
 
-In [high_mode.py](/Users/A200029998/Documents/pool-automation/custom_components/solar_load_controller/high_mode.py):
+In [high_mode.py](../custom_components/solar_load_controller/high_mode.py):
 
 - `allow_post_runtime_export_guard_restart(...)`
 
 ### High-mode tuning constants
 
 These are currently hardcoded in
-[coordinator.py](/Users/A200029998/Documents/pool-automation/custom_components/solar_load_controller/coordinator.py).
+[coordinator.py](../custom_components/solar_load_controller/coordinator.py).
 
 #### Shared high-mode forecast and restart behavior
 
@@ -346,7 +346,7 @@ the load can stop at the target instead of waiting for a later periodic update.
 
 ### Key helpers
 
-In [low_mode.py](/Users/A200029998/Documents/pool-automation/custom_components/solar_load_controller/low_mode.py):
+In [low_mode.py](../custom_components/solar_load_controller/low_mode.py):
 
 - `runtime_pressure(...)`
 - `runtime_wait_buffer_minutes(...)`
@@ -368,7 +368,7 @@ start path:
 ### Low-mode tuning constants
 
 These are currently hardcoded in
-[coordinator.py](/Users/A200029998/Documents/pool-automation/custom_components/solar_load_controller/coordinator.py).
+[coordinator.py](../custom_components/solar_load_controller/coordinator.py).
 
 #### Runtime pressure curve
 
@@ -510,7 +510,7 @@ force path activates it).
 
 ### Key helpers
 
-In [mid_mode.py](/Users/A200029998/Documents/pool-automation/custom_components/solar_load_controller/mid_mode.py):
+In [mid_mode.py](../custom_components/solar_load_controller/mid_mode.py):
 
 - `should_allow_mid_mode_assisted_run(...)`
   - returns `True` when AC-usable effective solar surplus meets the fixed ratio
@@ -537,7 +537,7 @@ minimum runtime target is reached.
 ### Mid-mode tuning constants
 
 These are defined in
-[mid_mode.py](/Users/A200029998/Documents/pool-automation/custom_components/solar_load_controller/mid_mode.py).
+[mid_mode.py](../custom_components/solar_load_controller/mid_mode.py).
 
 - `MID_FORECAST_ASSISTED_SURPLUS_RATIO = 0.55`
   - the AC-usable effective solar surplus must be at least 55% of load power
